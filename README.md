@@ -67,3 +67,11 @@ Assignment 2 – Game Lab: Arrays, Strings & Functions
 ---
 
 *This repository documents the implementation and understanding of fundamental C++ programming concepts through practical exercises and console-based games.*
+## Table of Contents
+
+- [Projects](#projects)
+- [Concepts Used](#concepts-used)
+- [Technologies](#technologies)
+- [How to Run](#how-to-run)
+- [Learning Outcomes](#learning-outcomes)
+- [Author](#author)
