@@ -120,6 +120,9 @@ Screenshots demonstrating the program outputs are available below.
 
 ![Squad Leaderboard](screenshots/leaderboard.png)
 
+### 4. Leaderboard Search
+![Leaderboard Search](screenshots/leaderboard-search.png)
+
 ## Learning Outcomes
 
 Through these projects, I practised:
